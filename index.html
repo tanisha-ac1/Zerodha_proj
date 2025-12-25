@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zerodha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Zerodha</h1>
+        <div class="search-bar">
+            <input type="text" id="search" placeholder="Search stocks...">
+        </div>
+    </header>
+
+    <main>
+        <section class="stock-section">
+            <h2>Stocks</h2>
+            <div id="stockList" class="stock-list"></div>
+        </section>
+
+        <section class="watchlist-section">
+            <h2>Watchlist ⭐</h2>
+            <div id="watchList" class="stock-list"></div>
+        </section>
+    </main>
+
+    <!-- Price Alert Modal -->
+    <div id="alertModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Set Price Alert</h2>
+            <p id="alertStock"></p>
+            <input type="number" id="alertValue" placeholder="Enter price">
+            <button id="setAlert">Set Alert</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
